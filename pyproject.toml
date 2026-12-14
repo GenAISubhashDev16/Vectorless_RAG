@@ -1,0 +1,27 @@
+[project]
+name = "vectorless-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "GenAISubhashDev16", email = "vsubhash817@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi>=0.168.0",
+    "openai>=3.68.0",
+    "pypdf>=7.3.1",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "rank-bm25>=0.2.2",
+    "requests>=2.34.2",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+vectorless-rag = "vectorless_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
